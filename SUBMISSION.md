@@ -1,9 +1,9 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** Ananya Sanodiya
-**Institution & Roll Identifier:** VIT - Bhopal (23BCY10131)
-**GitHub Repository Link:** https://github.com/ananya324/yubi-bond-pricing
-**Target Commit Hash:** a381d2e7f980c846a1f0c7378046480581036fa0
+**Candidate Name:** [Ananya Sanodiya]
+**Institution & Roll Identifier:**[ VIT - Bhopal (23BCY10131)]
+**GitHub Repository Link:**[ https://github.com/ananya324/yubi-bond-pricing]
+**Target Commit Hash:**[ a381d2e7f980c846a1f0c7378046480581036fa0]
 
 ## 1. Problem Definition
 Build a deterministic, high-throughput engine that turns a bond term sheet plus market data into prices and risk: coupon schedules with business-day rules, day-count fractions, accrued interest, price↔yield conversion, rate sensitivities, curve valuation, and price elasticity of demand for primary issuance (book-building).
