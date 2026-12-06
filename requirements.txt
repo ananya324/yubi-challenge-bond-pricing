@@ -1,0 +1,7 @@
+# Runtime has ZERO third-party dependencies (Python standard library only).
+# The pins below are for the test suite only, fully pinned including transitive deps.
+iniconfig==2.3.0
+packaging==26.3
+pluggy==1.6.0
+Pygments==2.21.0
+pytest==9.1.1

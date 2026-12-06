@@ -1,0 +1,36 @@
+{
+  "valuation_date": "2026-12-07",
+  "holidays": ["2026-12-25", "2027-01-26", "2027-03-29"],
+  "bonds": [
+    {"id": "GSEC-7.10-2036", "issue_date": "2026-04-08", "maturity_date": "2036-04-08",
+     "coupon_rate": 0.0710, "frequency": 2, "day_count": "30/360",
+     "quote": {"yield": 0.0680}},
+    {"id": "GSEC-6.75-2031", "issue_date": "2021-12-15", "maturity_date": "2031-12-15",
+     "coupon_rate": 0.0675, "frequency": 2, "day_count": "30/360",
+     "quote": {"yield": 0.0655}},
+    {"id": "CORP-A-9.25-2029", "issue_date": "2024-03-31", "maturity_date": "2029-03-31",
+     "coupon_rate": 0.0925, "frequency": 1, "day_count": "ACT/365F",
+     "quote": {"clean_price": 101.20}},
+    {"id": "CORP-B-10.50-2028", "issue_date": "2025-06-30", "maturity_date": "2028-06-30",
+     "coupon_rate": 0.1050, "frequency": 4, "day_count": "ACT/360", "eom": true,
+     "bdc": "MODIFIED_FOLLOWING", "quote": {"yield": 0.1090}},
+    {"id": "CORP-C-11.00-2027-MTHLY", "issue_date": "2025-01-31", "maturity_date": "2027-01-31",
+     "coupon_rate": 0.1100, "frequency": 12, "day_count": "ACT/365F", "eom": true,
+     "quote": {"clean_price": 99.90}},
+    {"id": "ZCB-2030", "issue_date": "2025-12-01", "maturity_date": "2030-12-01",
+     "coupon_rate": 0.0, "frequency": 0, "day_count": "ACT/365F",
+     "quote": {"yield": 0.0925}},
+    {"id": "STUB-8.00-2029", "issue_date": "2026-02-20", "maturity_date": "2029-07-15",
+     "coupon_rate": 0.0800, "frequency": 2, "day_count": "ACT/ACT ICMA",
+     "quote": {"yield": 0.0810}},
+    {"id": "SHORT-8.50-2027", "issue_date": "2022-03-15", "maturity_date": "2027-03-15",
+     "coupon_rate": 0.0850, "frequency": 2, "day_count": "ACT/ACT ICMA",
+     "quote": {"clean_price": 100.25}}
+  ],
+  "curve": [[0.25, 0.0575], [1, 0.0590], [3, 0.0615], [5, 0.0635], [10, 0.0655], [30, 0.0670]],
+  "orderbook": {
+    "bond_id": "CORP-A-9.25-2029",
+    "issue_size": 450,
+    "orders": [[98, 566], [99, 529], [100, 502], [101, 474], [102, 451]]
+  }
+}
